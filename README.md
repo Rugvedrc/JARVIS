@@ -1,4 +1,9 @@
-# JARVIS AI Assistant
+# JARVIS: AI Chatbot Assistant with Streamlit and Google Gemini
+
+<!-- overview -->
+**JARVIS is a beginner-friendly AI chatbot in Python** using Streamlit and the Gemini API, with session context and selectable personalities. Its successor is the multi-agent [JARVIS 2.0](https://github.com/Rugvedrc/JARVIS-2.0).
+
+<!-- /overview -->
 
 An advanced AI-powered chatbot built with Streamlit and Google's Gemini AI, featuring a sleek dark theme, context-aware conversations, and intelligent command processing.
 
@@ -277,3 +282,19 @@ For issues or questions:
 **Made with ❤️ using Streamlit and Google Gemini AI**
 
 *JARVIS is ready to assist you!* 🤖✨
+
+## FAQ
+
+### Which model does JARVIS use?
+
+Google Gemini, through the `google-generativeai` Python package.
+
+### Does it remember conversations?
+
+Only within the current session.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
